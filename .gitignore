@@ -1,0 +1,12 @@
+/main.pdf
+/references/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+*.swp
+*~
