@@ -38,6 +38,12 @@ LaTeX çıktısını PDF olarak derlemek için:
 make tex-pdf
 ```
 
+Overleaf için zip paketi oluşturmak için:
+
+```bash
+make tex-zip
+```
+
 ## Proje Yapısı
 
 - `main.typ`: Ana Typst belge yapılandırması ve bölüm sıralaması.
@@ -91,6 +97,12 @@ To compile the LaTeX output to PDF:
 
 ```bash
 make tex-pdf
+```
+
+To create a self-contained zip for Overleaf:
+
+```bash
+make tex-zip
 ```
 
 ## Project Structure
