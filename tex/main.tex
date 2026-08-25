@@ -15,7 +15,7 @@
 \else
   \usepackage{fontspec}
   \setmainfont{TeXGyreTermesX}[
-    Path = ../fonts/,
+    Path = fonts/,
     Extension = .otf,
     UprightFont = *-Regular,
     BoldFont = *-Bold,
@@ -30,9 +30,9 @@
 % Kılavuz Standartları: Kenar Boşlukları (Üst: 3cm, Alt: 3cm, Sol: 2.5cm, Sağ: 1.5cm)
 \usepackage[top=3cm, bottom=3cm, left=2.5cm, right=1.5cm]{geometry}
 
-% Kılavuz Standartları: 1.5 Satır Aralığı
+% Kılavuz Standartları: 1.5 Satır Aralığı (Typst leading: 0.85em dengi)
 \usepackage{setspace}
-\setstretch{1.5}
+\setstretch{1.25}
 
 % Kılavuz Standartları: 1.2 cm Paragraf Girintisi
 \setlength{\parindent}{1.2cm}
@@ -43,9 +43,9 @@
 \titleformat{\section}{\fontsize{12pt}{14pt}\bfseries}{\thesection.}{0.5em}{}
 \titleformat{\subsection}{\fontsize{12pt}{14pt}\bfseries}{\thesubsection.}{0.5em}{}
 \titleformat{\subsubsection}{\fontsize{12pt}{14pt}\bfseries}{\thesubsubsection.}{0.5em}{}
-\titlespacing*{\section}{0pt}{1.5em}{0.8em}
-\titlespacing*{\subsection}{0pt}{1.5em}{0.8em}
-\titlespacing*{\subsubsection}{0pt}{1.5em}{0.8em}
+\titlespacing*{\section}{0pt}{1.2em}{0.5em}
+\titlespacing*{\subsection}{0pt}{1.0em}{0.4em}
+\titlespacing*{\subsubsection}{0pt}{1.0em}{0.4em}
 
 % Şekil ve Tablo İsimlendirmeleri: 12 pt, Kalın etiket
 \usepackage{caption}
