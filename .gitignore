@@ -1,6 +1,10 @@
 /main.pdf
 /references/
 
+# LaTeX generated files (keep main.tex)
+/tex/*
+!/tex/main.tex
+
 # OS metadata
 .DS_Store
 Thumbs.db

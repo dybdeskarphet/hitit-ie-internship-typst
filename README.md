@@ -6,6 +6,7 @@ Hitit Üniversitesi Endüstri Mühendisliği Bölümü 1. Staj kılavuzuna uygun
 
 - [Typst](https://github.com/typst/typst)
 - Make (isteğe bağlı)
+- [Tylax](https://github.com/scipenai/tylax) (`t2l`, LaTeX çıktısı almak için isteğe bağlı)
 
 ## Kullanım
 
@@ -25,11 +26,25 @@ make watch
 typst watch --font-path fonts main.typ main.pdf
 ```
 
+Projeyi LaTeX formatına dönüştürmek için:
+
+```bash
+make tex
+```
+
+LaTeX çıktısını PDF olarak derlemek için:
+
+```bash
+make tex-pdf
+```
+
 ## Proje Yapısı
 
-- `main.typ`: Ana belge yapılandırması ve bölüm sıralaması.
+- `main.typ`: Ana Typst belge yapılandırması ve bölüm sıralaması.
 - `sections/`: 13 zorunlu staj bölümü ve ekler dosyaları (`.typ`).
 - `sections/00_on_sayfalar.pdf`: Resmi kapak, onay ve değerlendirme sayfaları.
+- `tex/main.tex`: LaTeX ana belge şablonu.
+- `scripts/`: Otomatik Typst -> LaTeX dönüştürücü betikler.
 - `fonts/`: TeX Gyre Termes yazı tipleri.
 
 ## Lisans
@@ -46,6 +61,7 @@ Typst internship report template formatted according to the Hitit University Ind
 
 - [Typst](https://github.com/typst/typst)
 - Make (optional)
+- [Tylax](https://github.com/scipenai/tylax) (`t2l`, optional for LaTeX export)
 
 ## Usage
 
@@ -65,11 +81,25 @@ make watch
 typst watch --font-path fonts main.typ main.pdf
 ```
 
+To export the project to LaTeX:
+
+```bash
+make tex
+```
+
+To compile the LaTeX output to PDF:
+
+```bash
+make tex-pdf
+```
+
 ## Project Structure
 
-- `main.typ`: Main entry point and page setup.
+- `main.typ`: Main Typst entry point and page setup.
 - `sections/`: 13 mandatory internship sections and appendices (`.typ`).
 - `sections/00_on_sayfalar.pdf`: Official cover, approval, and evaluation pages.
+- `tex/main.tex`: LaTeX main document template.
+- `scripts/`: Automated Typst -> LaTeX conversion scripts.
 - `fonts/`: TeX Gyre Termes fonts.
 
 ## License
